@@ -90,7 +90,7 @@ class MomentDETRPredictor:
 def run_example():
     # load example data
     from utils.basic_utils import load_jsonl
-    video_path = "run_on_video/example/RoripwjYFp8_60.0_210.0.mp4"
+    video_path = "run_on_video/example/_input_tmp.mp4"
     query_path = "run_on_video/example/queries.jsonl"
     queries = load_jsonl(query_path)
     query_text_list = [e["query"] for e in queries]
